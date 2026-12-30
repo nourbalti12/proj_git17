@@ -1,0 +1,15 @@
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environnements virtuels
+.venv/
+venv/
+
+# Configuration locale
+.vscode/
+.env
+
+# Fichiers temporaires
+*.tmp
